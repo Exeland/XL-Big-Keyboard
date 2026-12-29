@@ -1,0 +1,28 @@
+XL Big Keyboard — Third-party notices
+
+The following components are distributed under the Apache License, Version 2.0. See Apache-2.0.txt included here. The license applies to these components and does not license XL Big Keyboard itself.
+
+Kotlin Standard Library 2.2.10
+Copyright 2010-2025 JetBrains s.r.o. and Kotlin Programming Language contributors
+Includes work based on ThreeTenBP, Copyright (c) 2007-present, Stephen Colebourne & Michael Nascimento Santos
+Copyright 2007 Google Inc.
+Copyright 2011 The Guava Authors
+https://github.com/JetBrains/kotlin/tree/v2.2.10/libraries/stdlib
+
+JetBrains Annotations 13.0
+Copyright 2000-2013 JetBrains s.r.o.
+Copyright 2006 Sascha Weinreuter
+https://github.com/JetBrains/java-annotations
+
+Gson 2.11.0
+Copyright (C) 2008-2022 Google Inc.
+Copyright (C) 2010 The Android Open Source Project
+Copyright (C) 2017-2018 The Gson authors
+https://github.com/google/gson/tree/gson-parent-2.11.0
+
+Error Prone Annotations 2.27.0
+Copyright 2014-2017, 2021, 2023 The Error Prone Authors.
+https://github.com/google/error-prone/tree/v2.27.0/annotations
+
+Resources
+ABC launcher artwork supplied by the XL Big Keyboard project. Key sound generated for XL Big Keyboard. System fonts and emoji glyphs are rendered by Android and are not bundled as font files.
