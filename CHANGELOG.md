@@ -4,13 +4,13 @@
 
 В панели доступны до 10 записей буфера обмена. Они хранятся в памяти службы клавиатуры и видны при переключении приложений. Для вставки коснитесь записи.
 
-Проведите влево от Backspace для удаления слов. Эмодзи можно отключить в настройках.
+Проведите влево от Backspace для удаления слов. Эмодзи можно отключить в настройках. Документы собраны в разделе «О приложении». Язык политики конфиденциальности зависит от языка Android.
 
 Hold 123 to open the editing panel. Move the cursor with the arrows, select text, cut, copy and paste. Tap the letters key to return to typing.
 
 The panel shows up to 10 clipboard entries held in keyboard service memory. They remain visible when you switch apps. Tap an entry to paste it.
 
-Swipe left from Backspace to delete words. You can turn off the emoji layout in settings.
+Swipe left from Backspace to delete words. You can turn off the emoji layout in settings. Open About to find the privacy policy and licenses. The policy language follows your Android language settings.
 
 # XL Big Keyboard 1.0.0 (21)
 
