@@ -6,7 +6,11 @@
 
 Large keys for typing in English, Russian and Chuvash
 
-Android 8.0+ · 1.0.0 (21) · [APK · Latest](https://github.com/Exeland/XL-Big-Keyboard/releases/latest) · [Установка / Installation](INSTALL.md)
+Android 8.0+ · 1.1.0 (22) · [APK · Latest](https://github.com/Exeland/XL-Big-Keyboard/releases/latest) · [Установка / Installation](INSTALL.md)
+
+Hold 123 to open the editing panel. Move the cursor with the arrows, select text, cut, copy and paste. Tap the letters key to return to typing.
+
+The panel shows up to 10 clipboard entries held in keyboard service memory. They remain visible when you switch apps. Tap an entry to paste it.
 
 Make the keyboard taller for a larger touch area, or increase the letter size separately to make the keys easier to read. Set it up for yourself or help an older family member find a comfortable size.
 

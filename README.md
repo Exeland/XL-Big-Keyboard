@@ -8,7 +8,11 @@
 
 Large keys for typing in English, Russian and Chuvash
 
-Android 8.0+ · 1.0.0 (21) · [APK · Latest](https://github.com/Exeland/XL-Big-Keyboard/releases/latest) · [Установка / Installation](INSTALL.md)
+Android 8.0+ · 1.1.0 (22) · [APK · Latest](https://github.com/Exeland/XL-Big-Keyboard/releases/latest) · [Установка / Installation](INSTALL.md)
+
+Удерживайте «123», чтобы открыть панель редактирования. Перемещайте курсор стрелками, выделяйте, копируйте, вырезайте и вставляйте текст. Для возврата к буквам нажмите «АБВ».
+
+В панели доступны до 10 записей буфера обмена. Они хранятся в памяти службы клавиатуры и видны при переключении приложений. Для вставки коснитесь записи.
 
 Скачайте APK из последнего стабильного релиза, сверьте SHA-256 и откройте файл для установки. Android может показывать языки XL отдельными строками в списке клавиатур.
 
